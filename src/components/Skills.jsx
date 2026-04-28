@@ -1,36 +1,8 @@
 import { Box, SimpleGrid, Heading, Text, VStack } from "@chakra-ui/react";
+import { SiMongodb, SiExpress, SiReact, SiNodedotjs } from "react-icons/si";
 
-// --- Actual SVG Icons ---
-
-const FigmaIcon = (props) => (
-  <Box
-    as="svg"
-    viewBox="0 0 38 57"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    {...props}
-  >
-    <path
-      d="M19 28.5A9.5 9.5 0 1 1 38 28.5A9.5 9.5 0 0 1 19 28.5Z"
-      fill="#1ABCFE"
-    />
-    <path
-      d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19V57H9.5A9.5 9.5 0 0 1 0 47.5Z"
-      fill="#0ACF83"
-    />
-    <path d="M19 0H9.5A9.5 9.5 0 0 0 0 9.5V19H19V0Z" fill="#F24E1E" />
-    <path
-      d="M0 28.5A9.5 9.5 0 0 1 9.5 19H19V38H9.5A9.5 9.5 0 0 1 0 28.5Z"
-      fill="#A259FF"
-    />
-    <path
-      d="M38 9.5A9.5 9.5 0 0 1 28.5 19H19V0H28.5A9.5 9.5 0 0 1 38 9.5Z"
-      fill="#FF7262"
-    />
-  </Box>
-);
-
-const XdIcon = (props) => (
+// --- MERN Stack SVG Logos ---
+const MongoIcon = (props) => (
   <Box
     as="svg"
     viewBox="0 0 40 40"
@@ -38,20 +10,20 @@ const XdIcon = (props) => (
     xmlns="http://www.w3.org/2000/svg"
     {...props}
   >
-    <path
-      fillRule="evenodd"
-      clipRule="evenodd"
-      d="M5.5 8C5.5 6.61929 6.61929 5.5 8 5.5H32C33.3807 5.5 34.5 6.61929 34.5 8V32C34.5 33.3807 33.3807 34.5 32 34.5H8C6.61929 34.5 5.5 33.3807 5.5 32V8Z"
-      fill="#470137"
-    />
-    <path
-      d="M12.9238 14.542H14.6186L16.6341 18.0694L18.6496 14.542H20.3444L17.5186 19.349L20.5283 24.542H18.7996L16.6111 20.6726L14.4227 24.542H12.694L15.6881 19.326L12.9238 14.542ZM22.5694 14.542H24.8105C27.0517 14.542 28.3275 15.9327 28.3275 19.5415C28.3275 23.1503 27.0517 24.542 24.8105 24.542H22.5694V14.542ZM24.236 22.9559H24.6383C26.0405 22.9559 26.5463 22.1399 26.5463 19.5415C26.5463 16.9431 26.0405 16.1281 24.6383 16.1281H24.236V22.9559Z"
-      fill="#FF61F6"
-    />
+    <g>
+      <path
+        d="M20.6 6.5c.2-.5.7-.5.9 0 1.2 3.2 4.6 7.2 6.2 10.2 2.2 4.1 2.7 8.2 2.1 11.2-.7 3.7-3.2 6.7-6.2 8.2-.3.1-.5.4-.5.7v2.2c0 .5-.6.7-.9.3-1.2-1.7-2.2-3.5-2.2-3.5s-1.1 1.8-2.2 3.5c-.3.4-.9.2-.9-.3v-2.2c0-.3-.2-.6-.5-.7-3-1.5-5.5-4.5-6.2-8.2-.6-3 .1-7.1 2.1-11.2C15 13.7 18.4 9.7 19.6 6.5z"
+        fill="#47A248"
+      />
+      <path
+        d="M20.5 32.7s.9 1.5 1.7 2.7c.1.2.4.1.4-.1v-2.2c0-.4.2-.7.6-.9 2.7-1.3 5-4 5.7-7.4.6-2.8-.1-6.7-2-10.6-1.5-2.8-4.6-6.7-5.7-9.7-.1-.2-.4-.2-.5 0-1.1 3-4.2 6.9-5.7 9.7-1.9 3.9-2.6 7.8-2 10.6.7 3.4 3 6.1 5.7 7.4.4.2.6.5.6.9v2.2c0 .2.3.3.4.1.8-1.2 1.7-2.7 1.7-2.7z"
+        fill="#599636"
+      />
+    </g>
   </Box>
 );
 
-const AiIcon = (props) => (
+const ExpressIcon = (props) => (
   <Box
     as="svg"
     viewBox="0 0 40 40"
@@ -59,16 +31,80 @@ const AiIcon = (props) => (
     xmlns="http://www.w3.org/2000/svg"
     {...props}
   >
-    <path
-      fillRule="evenodd"
-      clipRule="evenodd"
-      d="M5.5 8C5.5 6.61929 6.61929 5.5 8 5.5H32C33.3807 5.5 34.5 6.61929 34.5 8V32C34.5 33.3807 33.3807 34.5 32 34.5H8C6.61929 34.5 5.5 33.3807 5.5 32V8Z"
-      fill="#330000"
+    <text
+      x="20"
+      y="25"
+      textAnchor="middle"
+      fontSize="18"
+      fill="#222"
+      fontFamily="Arial"
+      fontWeight="bold"
+    >
+      Ex
+    </text>
+  </Box>
+);
+
+const ReactIcon = (props) => (
+  <Box
+    as="svg"
+    viewBox="0 0 40 40"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    {...props}
+  >
+    <circle cx="20" cy="20" r="3.5" fill="#61DAFB" />
+    <ellipse
+      cx="20"
+      cy="20"
+      rx="16"
+      ry="6.5"
+      stroke="#61DAFB"
+      strokeWidth="2"
     />
-    <path
-      d="M15.4262 14.542L12.5449 24.542H14.4144L15.068 22.2592H18.7303L19.3838 24.542H21.2533L18.372 14.542H15.4262ZM17.8986 19.3444H15.8996L16.8991 15.8458L17.8986 19.3444ZM23.4913 16.542V24.542H25.2913V16.542H23.4913ZM24.3913 13.042C24.9436 13.042 25.3913 13.4897 25.3913 14.042C25.3913 14.5943 24.9436 15.042 24.3913 15.042C23.839 15.042 23.3913 14.5943 23.3913 14.042C23.3913 13.4897 23.839 13.042 24.3913 13.042Z"
-      fill="#FF9A00"
+    <ellipse
+      cx="20"
+      cy="20"
+      rx="6.5"
+      ry="16"
+      stroke="#61DAFB"
+      strokeWidth="2"
+      transform="rotate(60 20 20)"
     />
+    <ellipse
+      cx="20"
+      cy="20"
+      rx="6.5"
+      ry="16"
+      stroke="#61DAFB"
+      strokeWidth="2"
+      transform="rotate(120 20 20)"
+    />
+  </Box>
+);
+
+const NodeIcon = (props) => (
+  <Box
+    as="svg"
+    viewBox="0 0 40 40"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    {...props}
+  >
+    <g>
+      <polygon points="20,4 36,12 36,28 20,36 4,28 4,12" fill="#3C873A" />
+      <text
+        x="20"
+        y="27"
+        textAnchor="middle"
+        fontSize="12"
+        fill="#fff"
+        fontFamily="Arial"
+        fontWeight="bold"
+      >
+        Node
+      </text>
+    </g>
   </Box>
 );
 
@@ -88,13 +124,12 @@ export default function Skills() {
           My Skills
         </Heading>
         <Text color="gray.400">
-          Equipped with a diverse toolkit including Figma, Adobe XD, and
-          Illustrator.
+          MERN Stack: MongoDB, Express.js, React, and Node.js
         </Text>
       </Box>
 
-      <SimpleGrid columns={{ base: 1, md: 3 }} gap={6} w="100%">
-        {/* Figma */}
+      <SimpleGrid columns={{ base: 1, md: 4 }} gap={6} w="100%">
+        {/* MongoDB */}
         <VStack
           bg="whiteAlpha.50"
           border="1px solid"
@@ -102,17 +137,17 @@ export default function Skills() {
           p={10}
           borderRadius="2xl"
           gap={4}
-          _hover={{ borderColor: "#A259FF", transform: "translateY(-5px)" }} // Matches Figma Purple
+          _hover={{ borderColor: "#47A248", transform: "translateY(-5px)" }}
           transition="all 0.3s"
           cursor="pointer"
         >
-          <FigmaIcon boxSize="55px" />
+          <MongoIcon boxSize="55px" />
           <Text fontWeight="bold" fontSize="lg">
-            Figma
+            MongoDB
           </Text>
         </VStack>
 
-        {/* Adobe XD */}
+        {/* Express.js */}
         <VStack
           bg="whiteAlpha.50"
           border="1px solid"
@@ -120,17 +155,17 @@ export default function Skills() {
           p={10}
           borderRadius="2xl"
           gap={4}
-          _hover={{ borderColor: "#FF61F6", transform: "translateY(-5px)" }} // Matches XD Pink
+          _hover={{ borderColor: "#222", transform: "translateY(-5px)" }}
           transition="all 0.3s"
           cursor="pointer"
         >
-          <XdIcon boxSize="60px" />
+          <ExpressIcon boxSize="55px" />
           <Text fontWeight="bold" fontSize="lg">
-            Adobe XD
+            Express.js
           </Text>
         </VStack>
 
-        {/* Adobe Illustrator */}
+        {/* React */}
         <VStack
           bg="whiteAlpha.50"
           border="1px solid"
@@ -138,13 +173,31 @@ export default function Skills() {
           p={10}
           borderRadius="2xl"
           gap={4}
-          _hover={{ borderColor: "#FF9A00", transform: "translateY(-5px)" }} // Matches Ai Orange
+          _hover={{ borderColor: "#61DAFB", transform: "translateY(-5px)" }}
           transition="all 0.3s"
           cursor="pointer"
         >
-          <AiIcon boxSize="60px" />
+          <ReactIcon boxSize="55px" />
           <Text fontWeight="bold" fontSize="lg">
-            Illustrator
+            React
+          </Text>
+        </VStack>
+
+        {/* Node.js */}
+        <VStack
+          bg="whiteAlpha.50"
+          border="1px solid"
+          borderColor="whiteAlpha.100"
+          p={10}
+          borderRadius="2xl"
+          gap={4}
+          _hover={{ borderColor: "#3C873A", transform: "translateY(-5px)" }}
+          transition="all 0.3s"
+          cursor="pointer"
+        >
+          <NodeIcon boxSize="55px" />
+          <Text fontWeight="bold" fontSize="lg">
+            Node.js
           </Text>
         </VStack>
       </SimpleGrid>

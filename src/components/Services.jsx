@@ -3,23 +3,23 @@ import { Box, SimpleGrid, Heading, Text, VStack, Flex } from "@chakra-ui/react";
 const servicesData = [
   {
     id: "01.",
-    title: "UI/UX Design",
-    desc: "With a passion for simplicity and a focus on user experience, I design intuitive interfaces that make digital interactions seamless and enjoyable.",
+    title: "Frontend Development",
+    desc: "Building interactive and responsive user interfaces using modern frameworks like React, ensuring seamless user experiences across devices.",
   },
   {
     id: "02.",
-    title: "Web Design",
-    desc: "I create visually compelling, user-centered websites that combine functionality with a memorable user experience, ensuring every interaction feels.",
+    title: "Backend Development",
+    desc: "Creating robust server-side applications and RESTful APIs with Node.js and Express, focusing on scalability and security.",
   },
   {
     id: "03.",
-    title: "App Design",
-    desc: "I design mobile apps that prioritize user ease and engagement, transforming ideas into intuitive, impactful experiences right at users' fingertips.",
+    title: "Responsive Web Design",
+    desc: "Designing websites that adapt beautifully to any screen size, providing optimal viewing experiences on desktops, tablets, and smartphones.",
   },
   {
     id: "04.",
-    title: "Branding Design",
-    desc: "I craft cohesive brand identities that resonate with audiences, blending creativity and strategy to make lasting impressions across all touchpoints.",
+    title: "Web Performance Optimization",
+    desc: "Improving website speed and efficiency through best practices in code, image optimization, and resource management.",
   },
 ];
 
@@ -39,8 +39,8 @@ export default function Services() {
           My Services
         </Heading>
         <Text color="gray.400">
-          Bringing Your Ideas to Life With Tailored, User-Centric Design
-          Solutions
+          Empowering the web with modern, efficient, and user-friendly solutions
+          as an aspiring web developer.
         </Text>
       </Box>
 

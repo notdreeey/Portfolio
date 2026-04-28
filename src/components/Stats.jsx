@@ -14,21 +14,6 @@ export default function Stats() {
       wrap="wrap"
       gap={6}
     >
-      <Box
-        border="1px solid"
-        borderColor="whiteAlpha.300"
-        borderRadius="xl"
-        px={6}
-        py={2}
-        textAlign="center"
-      >
-        <Text fontSize="lg" fontWeight="bold">
-          Fiverr
-        </Text>
-        <Text fontSize="xs" color="yellow.400" letterSpacing="widest" mt={1}>
-          5 STARS ★★★★★
-        </Text>
-      </Box>
       <HStack gap={4}>
         <Text fontSize="4xl" fontWeight="bold">
           0
